@@ -2,6 +2,13 @@
 
 ## Planning
 
+### Project Management
+
+- Git/GitHub monorepo
+- GitHub issues, projects and boards
+  - Frontend
+  - Backend
+
 ### Database
 
 PostgreSQL
@@ -12,11 +19,15 @@ PostgreSQL
 | ---------------- | ---------- |
 | Design prototype | Figma      |
 | Framework        | ReactJS    |
-| JS flavor        | Vanilla JS |
-| CSS              |            |
-| UI Framework     |            |
-| ORM              | Sequelize? |
+| JS flavor        | TypeScript |
+| CSS              | -          |
+| UI Framework     | MaterialUI |
+| ORM              | TypeORM    |
 
 ### Backend
 
-NodeJS
+| Component | Solution  |
+| --------- | --------- |
+| Server    | ExpressJS |
+| ORM       | TypeORM   |
+| Auth      | JWT       |
